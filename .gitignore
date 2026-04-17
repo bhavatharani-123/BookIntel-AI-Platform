@@ -1,0 +1,40 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# Database files
+db.sqlite3
+db.sqlite3-journal
+
+# Vector Database store
+chromadb_store/
+test_chromadb_store/
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+.npm/
+
+# IDEs and environments
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

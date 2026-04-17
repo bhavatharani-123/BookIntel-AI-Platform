@@ -1,0 +1,11 @@
+django>=4.0
+djangorestframework
+django-cors-headers
+python-dotenv
+openai
+sentence-transformers
+chromadb
+requests
+beautifulsoup4
+torch
+numpy
